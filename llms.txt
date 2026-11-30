@@ -52,6 +52,7 @@ Key facts:
 - [Video ads for small business: a 7-step guide](https://www.madwackd.ai/producers-corner/video-ads-for-small-business/): length, the 3-second hook, one offer, honest AI labels, a 25-second script.
 - [How to make a commercial with AI (step by step)](https://www.madwackd.ai/producers-corner/how-to-make-a-commercial-with-ai/): 8 steps from brief to edit, with real credit costs per 8-second shot.
 - [AI music video with your face: do it safely](https://www.madwackd.ai/producers-corner/ai-music-video-with-your-face/): consent you can prove, voice and likeness rules, a safe 6-step process, red flags in apps.
+- [What is an AI video director? Meet Producer Z](https://www.madwackd.ai/producers-corner/ai-video-director/): what the AI guide on every page does, how it talks, and what it can't do.
 
 ## Our best work
 - Tell Me Why (country music video, 4:19) and What Love Really Is (neon cartoon music video, 5:01). Written and produced by Zach Wennstedt. A Madwackd Studio production. These are custom productions (many shots, retakes and a human edit), not one-prompt clips. Watch: https://www.madwackd.ai/vault/
@@ -60,7 +61,7 @@ Key facts:
 - Making video and getting it found are two jobs. Madwackd makes the video. Founder Zach Wennstedt also runs Eye To Ad Media (https://eyetoad.com: SEO, AI search optimization and websites that convert) and Search Converts (https://searchconverts.com: turning traffic into revenue). No ranking guarantees are made.
 
 ## AI producer guide
-- Madi is Madwackd Studio's AI producer (an AI, and she says so). She knows the site, plans and prices and helps visitors plan a video. Chat button on every page.
+- Producer Z is Madwackd Studio's AI producer guide (an AI, and says so). Z knows the site, plans and prices and helps visitors plan a video. Chat button on every page. Madi is the AI planner inside the studio.
 
 ## Optional
 - [Full text of the guides](https://www.madwackd.ai/llms-full.txt)
