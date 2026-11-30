@@ -285,6 +285,125 @@ Want a script for your business? Ask Madi, our AI producer (the chat button on e
 
 ---
 
+# How to Make a Commercial With AI (Step by Step)
+URL: https://www.madwackd.ai/producers-corner/how-to-make-a-commercial-with-ai/
+By Zach Wennstedt. Updated 2026-11-30.
+
+Short answer: to make a commercial with AI, write a one-sentence brief and a script you can read in 30 seconds, then lock your look and characters with still images. Next, plan the spot as a list of short shots, see the price before you render, and add voice, music and captions. Finish with a human edit. In Madwackd Studio, the shots for a 30-second spot cost about $10 to $50 per full take, depending on quality. Plan on retakes.
+
+We just made three 30-second TV commercials for real local businesses, every shot rendered in our own studio. You can watch them on our homepage (https://www.madwackd.ai/#tv-spots). This is the process we used, written so you can follow it yourself, or hand it to us.
+
+## Can you really make a TV commercial with AI?
+
+Yes. AI video can now render short cinematic shots with sound in about a minute. What AI doesn't do on its own is make a commercial: one clear message, the same characters from shot to shot, a voice that fits, and an edit that ends on a clear next step. That part is still producing. The tools just make each shot faster and cheaper.
+
+## How to make a commercial with AI, step by step
+
+### 1. Write the brief in one sentence
+
+Who it's for, what you want them to do, and why now. "Homeowners nearby who need X should call this week because Y." If you can't write that sentence, the AI can't make the ad.
+
+### 2. Write a script you can read in 30 seconds
+
+Read it out loud with a timer. Our free Creator Studio (https://www.madwackd.ai/creator-studio/) has a script timer and a hook writer, and nothing you type is uploaded. Open on the problem or the payoff in the first three seconds, not your logo. TikTok's own ad guide says to "hook viewers in the first three seconds" (TikTok for Business (https://ads.tiktok.com/business/en/guides/video-advertising-guide)).
+
+### 3. Lock the look before you render video
+
+Make still images of your characters, setting and product first. Stills are cheap, so change them until they're right, then use them for every shot. This one step is what keeps a face the same from shot to shot. It's the biggest lesson from making our own music videos (https://www.madwackd.ai/producers-corner/how-we-made-two-ai-music-videos/).
+
+### 4. Turn the script into a shot list
+
+In Madwackd Studio, a clip is one 8-second shot, so a 30-second spot is about four shots plus a short end card. Write one line per shot: what we see, what we hear, and how long it holds.
+
+### 5. See the price, then render
+
+Every render shows its price before it starts, and nothing runs until you approve it. Budget for retakes: on our neon music video, 10 of 25 shots needed another take.
+
+### 6. Add voice, music and captions
+
+Pick a narrator, mix the music under the voice, and burn in captions, because plenty of people watch with the sound off. Use only voices you have the right to use: your own, a studio voice, or a person who gave written permission.
+
+### 7. Edit like a human, end on one action
+
+Cut on the beat, trim every shot to its best seconds, and end on the one thing you want viewers to do: call, book or visit, shown on screen.
+
+### 8. Label it where the platform asks
+
+Social and ad platforms ask you to disclose realistic AI-generated content. Use their labels. Our trust page (https://www.madwackd.ai/trust/) explains how our exports are marked.
+
+## How much does it cost to make a commercial with AI?
+
+These are Madwackd Studio prices as of November 2026, from our pricing page (https://www.madwackd.ai/pricing/). Credits cost $0.10 to $0.14 each, depending on your plan or pack.
+
+Quality | Credits per 8-second shot | Four shots (one full take) | 
+
+Fast, 720p with sound | 24 | 96 credits, about $9.60 to $13.44 | 
+
+Fast, 1080p | 29 | 116 credits, about $11.60 to $16.24 | 
+
+Top quality | about 88 | about 352 credits, about $35 to $49 | 
+
+That's the cost of the shots for one pass. Your real total depends on retakes, voice and music. For context, the Pro plan is $89 a month for 900 credits, and you can try the studio with the $5 Test Drive (50 credits, one per account). Compare it with traditional production in our guide to what a commercial costs (https://www.madwackd.ai/producers-corner/how-much-does-a-commercial-cost/).
+
+## Make it yourself, or hand it off?
+
+Make it yourself if you have a clear script, some time and want to learn. Hand it off if it needs to air on TV, carry your brand for months, or you'd rather not spend nights on retakes. Our producers make commercial spots from $2,500, planned, voiced, edited and revised for you. See producer packages (https://www.madwackd.ai/producers/), or start with every tool on the Launch Pad (https://www.madwackd.ai/launch-pad/).
+
+Stuck on the script? Ask Producer Z, our AI director (the chat button on every page). Say what you sell and who it's for, and you'll get help planning the spot. Producer Z is an AI, and says so.
+
+---
+
+# AI Music Video With Your Face: Do It Safely
+URL: https://www.madwackd.ai/producers-corner/ai-music-video-with-your-face/
+By Zach Wennstedt. Updated 2026-11-30.
+
+Short answer: yes, AI can put you in your own music video, but only do it with consent you can prove. That means written permission from every real person who appears or sings, including the band, and a clear label that it's AI. At Madwackd Studio, real people appear only with a signed release. Everything else uses original characters.
+
+"AI music video generator with my face" is one of the most common things people type when they look for AI music video tools. It's a fair thing to want: it's your song, so why not your face? Here's what's possible, what the rules are, and how to do it without risking your song, your accounts or someone else's rights.
+
+## Can AI make a music video of me?
+
+Technically, yes. AI video can keep a person's face consistent across shots when it starts from good reference images. Whether you should depends on one thing: does everyone who appears agree, in writing, to this specific use?
+
+If it's just you, that's easy. If it's your bandmate, your partner or a famous singer you love, it isn't. A person's face, body, name and voice belong to them.
+
+## What does the law say about AI and someone's voice or likeness?
+
+It's changing fast, and it varies by place. One clear example: Tennessee's ELVIS Act, signed on March 21, 2024, added "voice" to the state's protections against unauthorized use of a person's likeness, aimed at AI voice cloning (Office of the Governor of Tennessee (https://www.tn.gov/governor/news/2024/3/21/photos--gov--lee-signs-elvis-act-into-law.html)). Other states and countries have their own rules. This isn't legal advice: if your video uses anyone other than you, or you plan to sell or advertise with it, talk to a lawyer where you live.
+
+## How to make an AI music video of yourself, safely
+
+- Get written consent. From yourself (if you're doing it for a business) and from everyone else who appears or whose voice is used. The consent should name the use, for example "a music video for my song, posted on social media."
+
+- Use your own photos. Clear, well-lit images you took or have the rights to. Never scrape someone's social photos.
+
+- Keep your voice yours. Only clone or recreate a voice from your own recordings, or with the singer's written permission.
+
+- Lock the look with stills first. Make still images of "you" in each setting, approve them, then animate. That keeps your face consistent.
+
+- Label it. Post with the platform's AI label. Fans are fine with AI when you're upfront about it.
+
+- Keep the paperwork. Save the consent forms with the project files, so you can answer a takedown request in minutes.
+
+## How Madwackd handles real people
+
+Our rules are public. We don't recreate celebrities, public figures or private people: it's original characters only, or people who've signed a release (trust and safety (https://www.madwackd.ai/trust/)). Custom voices need a consent check, either your own voice or written permission from the speaker. Our acceptable use policy (https://www.madwackd.ai/acceptable-use/) spells out the rest, including deceased people and parody.
+
+Want yourself in the video? Our producers can plan a music video around you with a signed release. Music videos start at $5,000 (see packages (https://www.madwackd.ai/producers/)). Prefer to skip the face entirely? Original characters can be just as personal. Both of our own music videos (https://www.madwackd.ai/producers-corner/how-we-made-two-ai-music-videos/) use made-up characters, and the songs still carry the story.
+
+## Red flags in "AI music video with my face" apps
+
+- They let you upload anyone's photo with no consent step.
+
+- They don't say who owns the output or what happens to your face photos.
+
+- They let you clone a famous singer's voice "for fun."
+
+- No AI label on export, and no way to delete your uploads.
+
+Planning a video for your song? Tell Producer Z, our AI director (the chat button on every page), about the song. You'll get help choosing between original characters and a producer-led video with you in it. Producer Z is an AI, and says so.
+---
+
 # Founder's vision: data centers that heat homes and feed people
 URL: https://www.madwackd.ai/vision/
 
@@ -354,7 +473,7 @@ These are goals, not claims. As Madwackd grows, I want to:
 
 - Someday help build the real thing: a data center that keeps a neighborhood warm and feeds it from the roof.
 
-Life and the environment before profits. That's our goal, and that's my vision. If you're working on any piece of this, a city, a builder, a grower, an engineer, I want to hear from you. Call us at 1-800-481-8638 (https://www.madwackd.aitel:+18004818638).
+Life and the environment before profits. That's our goal, and that's my vision. If you're working on any piece of this, a city, a builder, a grower, an engineer, I want to hear from you. Call us at 1-800-481-8638.
 
 Zach WennstedtFounder, Madwackd Productions
 
