@@ -486,3 +486,27 @@
 @media (max-width:360px){.gstage{--hdr:65px;--peek:150px}}
 @media (max-width:640px){.gstage .mh-band .mh-tiles{padding:3px 2px}.gstage .mh-band .mh-t{flex:1 1 auto}}
 .gstage .gs-replay{white-space:nowrap;flex:none}
+
+/* ---------- 2026-11-30 intro clean-up ---------- */
+/* replay or tab return: the dashboard leaves at once, never ghosting through the closed curtains */
+.gstage:not(.s-dash):not(.s-holo) .gs-holo{transition:none}
+/* Replay sits with the stage controls (top right) once the show is over; the small print sits under the stage, off the actors */
+.gs-ctrl .gs-replay{display:none}
+.gstage.s-done .gs-ctrl .gs-replay{display:inline-block}
+.gs-foot-out{justify-content:center;max-width:none;margin:0;padding:10px 16px 12px;background:#07060b}
+.gs-foot-out .gs-cap{max-width:900px;text-align:center;background:none;border:0;padding:0}
+@media (min-width:901px){
+  /* three signs: the Genie ducks under them instead of hiding behind them */
+  .gstage.s-signs:not(.s-signsout) .gs-genie{transform:scale(.6)}
+}
+/* the full example dashboard fits above the tile band on laptop-height screens */
+@media (min-width:901px) and (max-height:960px){.gs-holo{top:10%}.gs-holo .wd-q li:nth-child(n+2){display:none}.gs-holo .wd-tank{margin-top:4px}}
+@media (max-width:900px){
+  /* phones: signs hang inside the curtains and below the Sound and Skip buttons */
+  .gs-sign{top:21%;width:27.5%}
+  .gs-sign.s1{left:6.5%}.gs-sign.s2{left:36.25%}.gs-sign.s3{left:66%}
+  /* Producer Z's bubble repeats the headline card, so on phones the card speaks alone */
+  .gstage.s-c1:not(.s-c1out) .gs-z-say,.gstage.s-c2:not(.s-c2out) .gs-z-say{visibility:hidden}
+}
+/* curtain call on laptops: the example dashboard shrinks to a corner prop so the wish sign and its ropes hang clear of it */
+@media (min-width:901px) and (max-width:1600px){.gstage.s-console.s-holo .gs-holo{transform:perspective(1200px) rotateY(-8deg) scale(calc(var(--hs) * .5))}}
